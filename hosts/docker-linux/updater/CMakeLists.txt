@@ -11,6 +11,6 @@ init_git_repositories() # Begin list-of repositories
 include(${root}/sources-current.cmake)
  
 register_source(YUNI CURRENT ${root}/yuni GIT origin/master)
-register_source(IMPL-STABLE CURRENT ${root}/impl-stable GIT origin/master)
+#register_source(IMPL-STABLE CURRENT ${root}/impl-stable GIT origin/master)
 
 register_update_all()

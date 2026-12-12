@@ -112,11 +112,11 @@ register_source(CHICKEN DEP
     #"origin/master"
     )
 
-register_source(CHICKEN DEP
-    "impl-current/chicken-eggs/chicken-r7rs-deps"
-    GIT
-    "origin/master")
-
+#register_source(CHICKEN DEP
+    #"impl-current/chicken-eggs/chicken-r7rs-deps"
+    #GIT
+    #"origin/master")
+    
 register_source(RACKET DEP
     "impl-current/racket-pkgs/scheme-lib"
     GIT
